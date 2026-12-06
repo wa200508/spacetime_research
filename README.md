@@ -20,3 +20,7 @@ Start with the [research report](synthesis/research_report.md). The first result
 **Epistemic labels**
 
 E is an experimental observation, F a formal result under stated assumptions, A an architectural inference, H a hypothesis, S speculation, and R a rejected or revised claim. Multiple labels in a section refer to different claims. An A claim records a constraint a successful architecture would need to reproduce. An H claim proposes how an architecture could reproduce it.
+
+## Public-domain dedication
+
+The original research materials in this repository are dedicated to the public domain under CC0 1.0 Universal. Anyone may copy, adapt, and share them for any purpose. Cited third-party works remain subject to their own terms. [Full legal text](LICENSE)
