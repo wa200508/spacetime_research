@@ -2,6 +2,17 @@
 
 ## Next investigation
 
+**H. Can a nongeometric rule select how physical control resources are reused, admitting some channels while excluding other channels under composition?** The second investigation derived a conditional control split, then broke its isolation by allowing a shared probe. Charging the probes protected against some direct couplings, but neutral logical registers could be assembled and used as relays. The next model has to specify how physical controls acquire, retain, and pass such resources. [Second investigation](synthesis/interface_selection.md)
+
+1. Start from noncommuting physical data, such as a small interaction or error algebra and a rule for generating more resources. Ask whether the data identify at least three independently operable families. List the admissible elementary preparations, measurements and couplings before looking at signaling. A hand-assigned list of forbidden pairs would supply the dependency restriction the model is meant to explain.
+2. Look for one realizable coupling that transmits a chosen bit and one receiver readout whose statistics are invariant for every admitted choice at a different family. Include a jointly readable distinction to keep separation from becoming universal isolation. Derive those cases using the same composition rule.
+3. Attack the invariant readout with a spectator returned unchanged, a reusable coherent probe, a copied classical record and a neutral register encoded in composite charged resources. Check whether transitivity appears when one family can use both a received result and a sending control. Verify which inputs really permit that relay.
+4. Compare the result to a rule with unrestricted reuse of all neutral registers. If a stronger rule works, identify what physical data distinguishes access to two resources with the same conserved charges. Trace that data back to an independently justified mechanism, such as a restriction in the algebra of available interactions.
+
+A finite model would address which dependencies are admitted and whether they compose. The separate question of whether many such dependencies organize into a Lorentzian causal structure would then need a model of its own. [Relativistic benchmarks](phenomena/relativistic_causality.md)
+
+## Protocol for the second investigation
+
 **H.** Can intrinsic symmetry and resource rules select distinct independently operable families of controls and readouts, while also selecting a way to connect them?
 
 The present evidence gives exact no-signaling once the separable control is supplied. The next experiment should ask which nongeometric restriction could supply it. Give the selection rule a global operator algebra and independently specified data, such as a symmetry action and a state-preparation or reference-resource rule. Withhold spatial locations, a tensor partition, a no-signaling graph, the desired readout, and a universal schedule. A symmetry may select sectors without selecting separate controls within them. Record exactly what each new piece of data contributes.

@@ -1,4 +1,6 @@
-# Findings from the first investigation
+# Findings
+
+## First investigation
 
 | Class | Finding | Scope |
 | --- | --- | --- |
@@ -13,3 +15,15 @@
 | S | A generalized pipeline might organize the reuse of available relationships. | The analogy currently has no rule for choosing the dependencies. [Candidate registry](architectures/candidate_registry.md#5-asynchronous-availability-of-dependencies) |
 | R | Generic dark fringes, normalization alone, a prescribed clockless dependency graph, and redundant records as a universal precondition are insufficient origin explanations. | Counterexamples and missing inputs are recorded in the audit. [Circularity audit](critiques/circularity_audit.md) |
 | R | Exact local no-signaling for specified interfaces implies an invariant finite causal cone. | The theorem has no construction of a dependency geometry. An all-to-all availability model and an assembly of entirely isolated interfaces can both be built from quantum operations. The restriction and its organization are separate targets. [Relativistic benchmarks](phenomena/relativistic_causality.md) |
+
+## Second investigation
+
+| Class | Finding | Scope |
+| --- | --- | --- |
+| F | Global symmetry data alone cannot equivariantly select two complementary full quantum factors within one multiplicity block. A static invariant reference, or a commuting family of such references, leaves a rank-one phase obstruction. | Assumes finite dimension, a given symmetry representation, and identification of a pair up to exchange. It permits block selection, unresolved families of decompositions, and extra noncommuting or operational inputs. [Symmetry and reference test](experiments/conceptual/interface_selection.md#1-test-symmetry-and-static-references) |
+| F | A real four-dimensional connected reversible control group has two intrinsic Lie ideals that give two commuting qubit algebras. | Read and write access uses additional phase-reference probes, and exact standalone isolation uses separate probe access. [Construction](experiments/conceptual/interface_selection.md#3-derive-and-operate-the-two-control-families) |
+| F | An orientation-reversing exchange gains determinant plus one when extended by a two-level spectator. A coherent shared probe with the specified local conditional couplings generates the same larger real control algebra. | The resulting available transformations can affect the other family's readout even though the bare control group factorizes. [Composition tests](experiments/conceptual/interface_selection.md#4-test-a-spectator-and-a-reusable-probe) |
+| F | Single-charge probes can preserve an opposite irreducible factor under symmetry-preserving interactions. Four spin-one-half probes can also support a usable, neutral encoded register. | A resource rule admitting every neutral register where neutral coupling is permitted allows an encoded relay. [Charge-selective test](experiments/conceptual/interface_selection.md#5-test-a-charge-selective-repair) |
+| A | The availability of a quantum control can depend on whether its probe, reference, or record can be reused in other operations. | A stable control interface requires a composition rule for both native and generated resources. This is an architectural inference from the contrasting toy cases. [Second investigation](synthesis/interface_selection.md) |
+| H | A principled constraint on preparation and reuse of generated control resources could select which interfaces connect. | A three-family model must exhibit a permitted signal and a robust inaccessible readout across the same admitted composition rules. [Next investigation](OPEN_QUESTIONS.md#next-investigation) |
+| R | Connected control on each isolated system, or a symmetry label alone on each resource, supplies compositional isolation by itself. | A spectator or shared probe defeats the real-rotation rule under the tested extensions. An encoded neutral register defeats the tested charge-only relay rule. [Circularity audit](critiques/circularity_audit.md#second-investigation) |

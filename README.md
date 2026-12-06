@@ -2,19 +2,18 @@
 
 An investigation into causality, quantum mechanics, and the emergence of spacetime.
 
-**First investigation**
+## Investigations
 
-Why can nature support relationships that cannot be converted into independently usable causal dependencies?
-
-Start with the [research report](synthesis/research_report.md). The first result is conditional. Quantum composition explains why independent deterministic controls leave another interface's complete readout statistics unchanged, even when joint statistics change. The origin of independently controllable interfaces is open.
+1. [Why a relationship need not be a usable dependency](synthesis/research_report.md). Joint distinctions and controllable signals have different operational requirements.
+2. [What makes a control independently usable?](synthesis/interface_selection.md). Two control families can arise from a nongeometric rule, yet a shared probe can restore signaling between them. The second investigation tests what the rule must preserve under composition.
 
 | Research record | Contents |
 | --- | --- |
 | [Research brief](RESEARCH_BRIEF.md) and [hypothesis](HYPOTHESIS.md) | Commission, guiding statements, and what would count as architectural complementarity |
-| [Evidence matrix](literature/evidence_matrix.md), [primary-source notes](literature/source_notes/first_investigation.md), and [bibliography](literature/bibliography.md) | Observations, formal results, assumptions, and compatible interpretations |
+| [Evidence matrix](literature/evidence_matrix.md), source notes on [causal availability](literature/source_notes/first_investigation.md) and [independent controls](literature/source_notes/interface_selection.md), and [bibliography](literature/bibliography.md) | Observations, formal results, assumptions, and compatible interpretations |
 | [Assumption inventory](ASSUMPTIONS.md) and [glossary](GLOSSARY.md) | Operational terms and the premises behind existing formulations |
 | [Candidate registry](architectures/candidate_registry.md) and [circularity audit](critiques/circularity_audit.md) | Competing mechanisms, controls, and failure conditions |
-| [Conceptual diagnostics](experiments/conceptual/availability_tests.md) and [relativistic benchmarks](phenomena/relativistic_causality.md) | Exact small counterexamples and the requirements for a geometric explanation |
+| Diagnostics for [causal availability](experiments/conceptual/availability_tests.md) and [independent controls](experiments/conceptual/interface_selection.md), and [relativistic benchmarks](phenomena/relativistic_causality.md) | Exact small counterexamples and the requirements for a geometric explanation |
 | [Findings](FINDINGS.md), [open questions](OPEN_QUESTIONS.md), and [research log](RESEARCH_LOG.md) | Classified results, a concrete follow-up, and the record of revisions |
 
 **Epistemic labels**

@@ -40,3 +40,11 @@
 - Malament, D. B. (1977). “The class of continuous timelike curves determines the topology of spacetime.” *Journal of Mathematical Physics* 18, 1399–1404. [Published paper](https://doi.org/10.1063/1.523436)
 - Ehlers, J., Pirani, F. A. E., & Schild, A. (1972, republished 2012). “The geometry of free fall and light propagation.” *General Relativity and Gravitation* 44, 1587–1609. [Reprint](https://doi.org/10.1007/s10714-012-1353-4)
 - Surya, S. (2019). “The causal set approach to quantum gravity.” *Living Reviews in Relativity* 22, 5. [Research review](https://doi.org/10.1007/s41114-019-0023-1)
+
+## Selecting and composing independent controls
+
+- Knill, E., Laflamme, R., & Viola, L. (2000). “Theory of Quantum Error Correction for General Noise.” *Physical Review Letters* 84, 2525–2528. [Author preprint](https://arxiv.org/abs/quant-ph/9908066)
+- Makhlin, Y. (2002). “Nonlocal Properties of Two-Qubit Gates and Mixed States, and the Optimization of Quantum Computations.” *Quantum Information Processing* 1, 243–252. [Author preprint](https://arxiv.org/abs/quant-ph/0002045)
+- Altafini, C. (2002). “Controllability of quantum mechanical systems by root space decomposition of su(N).” *Journal of Mathematical Physics* 43, 2051–2062. [Author preprint](https://arxiv.org/abs/quant-ph/0110147)
+- Marvian, I., & Spekkens, R. W. (2014). “Modes of asymmetry: The application of harmonic analysis to symmetric quantum dynamics and quantum reference frames.” *Physical Review A* 90, 062110. [Author preprint](https://arxiv.org/abs/1312.0680)
+- Lostaglio, M., & Müller, M. P. (2019). “Coherence and Asymmetry Cannot be Broadcast.” *Physical Review Letters* 123, 020403. [Author preprint](https://arxiv.org/abs/1812.08214)
