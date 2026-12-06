@@ -64,3 +64,7 @@
 ## Topological excitation identity and reuse
 
 - See the [topological excitation source record](source_notes/topological_excitations.md) for the toric code and its boundaries, algebraic charge sectors, fracton mobility, Ising fusion, entanglement reconstruction, and fractional quantum Hall evidence.
+
+## Observable support and modular reconstruction
+
+- See the [observable support source record](source_notes/observable_support.md) for source and detector comparisons, dynamical locality, algebraic complements, and reconstruction from modular inclusions or conjugations.

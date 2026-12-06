@@ -2,6 +2,15 @@
 
 ## Next investigation
 
+**H. What physical property could select a nontrivial half-sided inclusion of observables?** A common state and suitable nested algebras yield an ordered continuum. Known field theories can relate algebraic support to changes under specified perturbations. Neither result supplies the initial family of physically available changes or explains its sidedness. [Tenth investigation](synthesis/support_from_observables.md)
+
+1. Compare ways of selecting observable families from invariance under physically justified alterations of a whole process. State where the alterations come from, including which can be realized, what they preserve, and which descriptions count as the same physical operation. Withhold sender and receiver roles, spatial regions, and orientation.
+2. Test the selection with an independent continuation. As a positive control, recover the localization test for a specified relativistic field and its exterior perturbations. As failure controls, test the early and late sources with identical final field action and the massless model whose apparent local observables change when source perturbations are admitted.
+3. Check whether two distinct selected families share a state with the needed cyclicity and separation, and whether the larger family's modular flow confines the smaller in only one direction. Look for a physical reason for this property that also predicts a usable comparison in a relative commutant. The Lechner–Scotford deformation is a benchmark for detecting a false inference from symmetry and sidedness to bounded support.
+4. Treat exact one-sidedness and finite approximations separately. A proposed finite precursor should specify its range and a continuum or nonrecurrent limit. Where several candidate directions arise, test that their overlaps give consistent accessibility and that adding a new physical probe preserves the purported causal boundary. [Reconstruction diagnostics](experiments/conceptual/observable_support.md)
+
+## Protocol after the ninth investigation
+
 **H. Can physical composition select where a comparison is supported without taking the regions as input?** The toric code explains when two routes act equivalently and when a winding or intermediate excitation makes their difference usable. Conservation and fusion also determine which joint charge readings are compatible. These results use an existing local operator algebra. The next investigation should ask what independently motivated data could select an equivalent support structure. [Ninth investigation](synthesis/topological_excitations.md)
 
 1. Compare at least two ways to recognize when whole processes are physically interchangeable, such as deformation invariance and equality under continuations permitted by the dynamics. Distinguish an equivalence for one preparation, one readout or one sector from equivalence that survives the available compositions. Write down the physical source of the permitted comparisons before using them as data.

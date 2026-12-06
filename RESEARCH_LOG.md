@@ -64,3 +64,11 @@
 - Compared the lattice and algebraic derivations with ground-state reconstruction of fusion and evidence from fractional quantum Hall shot noise and interferometry. The toric-code and double-semion comparison supplies a case where fusion rules match and phase-sensitive predictions differ. Recorded the state, geometry, local operator support, and physical controls supplied in each case.
 - Verified the toric-code and X-cube identities on small periodic lattices using exact parity calculations. Checked the loop measurement effects and the Ising fusion probabilities in exact arithmetic.
 - Prioritized the origin of support for comparison. The next selection rule must obtain predictive equivalences and failure conditions without receiving the spatial regions it is meant to recover. [Ninth investigation](synthesis/topological_excitations.md)
+
+## 2026-12-06 · Tenth investigation
+
+- Constructed two compact free-field sources with identical completed scattering action and different intervening records. Compared the source-location ambiguity with the exact absence of massless response at strictly timelike points in the Huygens regime.
+- Traced two ways modular data can recover spatial structure. One half-sided inclusion can determine an ordered line with interval algebras under standardness. A different reconstruction supplies $2+1$-dimensional wedge labels under reflection axioms and requires order preservation separately for locality.
+- Used the fixed-modular-data deformation with scalar bounded-interval algebras to test locality inferred from symmetry alone. Derived constraints on bounded and recurrent modular constructions.
+- Compared selection by invariant responses with dynamical locality and its dependence on admitting external-source perturbations. The next question is the physical origin of a half-sided selection rule and usable observables in the resulting overlaps. [Tenth investigation](synthesis/support_from_observables.md)
+- Checked the source identities and the retarded integral for a traveling pulse symbolically, along with the modular scaling and density-matrix flow formulas.
