@@ -42,3 +42,10 @@
 - Compared an absent mode with an initially empty one that can be populated by reversing an admitted reaction.
 - Distinguished exact reversible programming, noisy activation, and exact decoupled return of a program. Verified activation with overlapping programs and the different behavior of mixed programs returned only in marginal.
 - Applied the faithful process-state test to isolation under a fixed processor. A null with a fully retained reference constrains all program choices on the tested support. [Programmed access](experiments/conceptual/programmed_access.md)
+
+## 2026-12-06 · Seventh investigation
+
+- Reviewed the first six investigations as evidence about participation, reuse, distinguishability, order and geometry. Retained their original models as conditional diagnostic controls.
+- Examined what counts as a physical system in observable-induced factorizations, algebraic field theory, gauge constraints, exchange interference, collective excitations, conservation, relational quantum mechanics and physical record formation.
+- Distinguished amplitude gluing and the action principle from selection of physically usable boundaries. Used rephasing, memory, constrained joint preparation and alternative record descriptions to identify where the proposed explanation could be circular.
+- Compared four candidate principles on explanatory gain, supplied structure, and independently checkable failures. Recorded the next selection question before introducing a new model. [Architectural synthesis](synthesis/systems_from_composition.md)

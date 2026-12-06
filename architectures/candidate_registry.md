@@ -2,6 +2,8 @@
 
 The same observation can be accounted for by different physical organizations. Each entry gives the proposed source of restriction, its independent premises, and a test it could fail. At this stage the candidates account for different portions of the target.
 
+The [seventh investigation's candidate principles](relational_composition.md) start before any independent control interface has been supplied. The models below provide operational diagnostics for those principles once they produce candidates for physical systems, readouts, and relationships.
+
 ## 1. Compositional normalization
 
 **H.** Independent acts have a rule for composing and discarding outputs such that closing a complete operation in one part leaves the other part's readouts invariant. A receiver can use a distinction when a new output or coupling enters the receiver's physical readout. **F.** This mechanism works in standard quantum theory for separated factors with deterministic local operations. It also works in a classical stochastic model with complete local operations. Sharing states while retaining a consistent discard can support correlations without providing a channel. [Chiribella et al.](https://arxiv.org/abs/1011.6451) · [Beckman et al.](https://arxiv.org/abs/quant-ph/0102043)

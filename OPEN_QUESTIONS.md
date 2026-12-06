@@ -2,6 +2,15 @@
 
 ## Next investigation
 
+**H. Can physically motivated composition rules select a family of identifiable systems and determine which of their distinctions can be reused?** The revised inquiry starts with descriptions of whole alternatives. It treats the system–environment distinction, operational independence, and causal separation as possible outputs. Previous channel models provide counterexamples and checks once a proposal gives meaning to the interfaces they use. [Seventh investigation](synthesis/systems_from_composition.md)
+
+1. Compare selection by invariance, predictive closure, durable records, and global consistency before implementing another gate or mediator model. State which action, state, alternatives, physical constraints, and composition data a candidate receives. Identify any part of the input that already specifies components, support, or a causal cut.
+2. Look for a rule that predicts a system boundary and a failure of that boundary under changed physical conditions. Use a collective excitation or the breakdown of a reduced hydrodynamic description as a positive comparison, and a shared gauge constraint as a control against equating systems with tensor factors.
+3. Test compatibility of joint preparations and availability of local and joint records only after the proposed boundary has been obtained. Check whether the same allowed compositions account for reidentification, interference, and independently reusable differences under previously unused probes and contexts.
+4. Test co-emergence of system identity and causal separation. Require a physically justified difference between which descriptions can be jointly realized and which changes can be reused as input to another process. Leave clock, metric and cone recovery to the stage where this distinction has been derived. [Discriminating tests](architectures/relational_composition.md#criteria-for-deciding-between-the-candidates)
+
+## Protocol after the sixth investigation
+
 **H. Can independently justified rules for which events can use the same physical mediator yield a stable pattern of event-to-event access?** The fuel model rules out treating net expenditure as a universal bound. A mediator can return to its initial state while the receiver learns a chosen bit. The internal-clock model gives exact conditional stages while leaving the timing of available readouts to a distinct rule. The program diagnostic separates changes of state within a fixed resource class from changes of available interactions. The next model must derive how clock facilities and native or encoded mediators become physically available. [Third through sixth investigations](synthesis/composition_and_causal_geometry.md)
 
 1. Start with a preparation and control rule that generates or consumes a resource whose interaction possibilities depend on how it was physically produced. Use distinct resonant fuel types as a baseline. Compare a rule that supplies charge classes directly with one that physically generates and retains them. Specify the controller, the receiver, and the way one can compare their records.

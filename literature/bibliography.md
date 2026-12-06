@@ -52,3 +52,7 @@
 ## Operational composition and geometry
 
 - See the [composition and geometry source record](source_notes/composition_and_causal_geometry.md) for primary references and the assumptions of the relay, causal-order, quantum-walk, clock and catalytic-resource comparisons.
+
+## Emergent systems and architectural composition
+
+- See the [system emergence source record](source_notes/system_emergence.md) for primary references on path-integral gluing, invariance, subsystem algebras, collective physics, relational quantum mechanics, and physical records.

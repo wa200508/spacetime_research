@@ -18,3 +18,16 @@ The same word can name an empirical regularity, a definition, or a postulate. Th
 | Fundamental system boundaries, chronology, topology and discreteness | Unverified architectural assumptions | Do not infer them from lab labels, time slices, mathematical paths, convenient regulators, or finite diagnostics. A partial order also needs a justification for transitivity and absence of cycles. |
 | Literal computation, simultaneous path execution or universal realization stages | Interpretative commitments | No observation in the initial evidence requires these. A physical mechanism should make operational predictions beyond the terminology used to describe it. |
 | Inaccessibility and existence | Distinct claims | Inability to read a distinction with stated resources establishes an operational restriction. Any conclusion about existence or ontology requires additional premises. |
+
+## Audit added in the seventh investigation
+
+| Candidate input | What it can already supply | What an architecture-first selection still has to establish |
+| --- | --- | --- |
+| A basis, factorization, or accessible observable algebra | A way to label distinctions, restrict states, and sometimes uniquely describe tensor factors from commuting algebras | Which distinctions and readouts are physically available, including equivalence under a change of representation |
+| A region, boundary, or history slice | A place to glue amplitudes or an index for local algebras | Whether the cut can be selected without the desired geometry and whether the retained data are independently usable |
+| Global conservation or a choice of gauge | Restrictions on allowed combinations of descriptions | Which invariant quantities are separately variable, when they are shared, and whether they identify persistent effective processes |
+| A selected projection or coarse-graining | An effective list of retained variables and a corresponding omitted description | Why this choice is robust under changes of context, and which omitted relationships reappear as memory or measurable differences |
+| A model of reading or recording | Which pointer variables survive or become redundantly recoverable from designated fragments | How the fragments, records and independent acts of comparison become physically identifiable |
+| A global consistency rule | A criterion for admissible probabilities or compatible completions | Whether consistency selects the independent descriptions or is applied to an already partitioned set of experiments |
+
+These are different modeling inputs. The [seventh investigation](synthesis/systems_from_composition.md) tests what each can explain and which distinctions still need a physical origin.
