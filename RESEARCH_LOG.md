@@ -36,3 +36,9 @@
 - Implemented exact fuel-budget and returned-mediator experiments. The budget excludes high carrier levels with one carrier, while resident excitations can relay a chosen distinction using the same fuel. Recorded a scoped repair using distinct fuel types and its dependence on available preparations and couplings.
 - Checked a finite mediator with input-independent standalone statistics at every gate boundary, while joint coherent control transfers a chosen bit.
 - Consolidated the three investigations and their primary-source comparisons. [Research synthesis](synthesis/composition_and_causal_geometry.md)
+
+## 2026-12-06 · Sixth investigation
+
+- Compared an absent mode with an initially empty one that can be populated by reversing an admitted reaction.
+- Distinguished exact reversible programming, noisy activation, and exact decoupled return of a program. Verified activation with overlapping programs and the different behavior of mixed programs returned only in marginal.
+- Applied the faithful process-state test to isolation under a fixed processor. A null with a fully retained reference constrains all program choices on the tested support. [Programmed access](experiments/conceptual/programmed_access.md)

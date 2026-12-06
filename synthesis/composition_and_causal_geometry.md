@@ -1,6 +1,6 @@
 # What turns available operations into a causal boundary?
 
-*Third through fifth investigations · 6 December 2026*
+*Third through sixth investigations · 6 December 2026*
 
 The first two investigations identified a distinction between a relationship that affects joint outcomes and one that a receiver can use. They also showed how shared probes can reconnect two independently controllable families. This work tested what would keep some connections unavailable under composition, then asked what that result would need to become a relativistic causal structure.
 
@@ -32,8 +32,14 @@ This candidate survives a specific class of compositions. It fails if cross-bloc
 
 A two-level mediator sharpens the criterion. With suitable conditional controls, its own outcome statistics can stay identical at every gate boundary while the complete protocol transmits a bit. Checking a candidate carrier's separate readout at each stage can miss the use of its joint relationships under coherent composition. [Finite mediator test](../experiments/conceptual/fuel_and_catalysts.md#a-finite-mediator-can-keep-the-same-separate-readout-throughout) · [Proctor, Dooley & Kendon](https://arxiv.org/abs/1402.6674)
 
+## VI. Can an accessible program determine which channels exist?
+
+**F.** An unused charge-conversion mode and an absent mode have different possibilities. Even a vacuum mode can be populated by a reverse process if an appropriate emitter is already present. For a fixed quantum processor, overlapping program states can switch a particular receiver from exact isolation to a probabilistic signal. Two overlapping programs that are returned exactly and uncorrelated with the data must instead implement the same data channel. The difference depends on the physical status of the program and what remains available after use. [Programmed-access tests](../experiments/conceptual/programmed_access.md)
+
+**F.** A complete reference gives a sharper way to test an apparent absence of access. If the receiver retains a reference entangled with every degree of freedom in the program subspace, equality of the two complete output states implies equality for every program state on that subspace under the same operations. A null on the program's mixed marginal alone gives weaker evidence. This distinguishes a real change of available interfaces from a different use of resources already supported by the same processor. [Faithful-reference diagnostic](../experiments/conceptual/programmed_access.md#an-exact-null-with-a-complete-reference-cannot-be-undone-by-the-same-inputs) · [D'Ariano & Lo Presti](https://doi.org/10.1103/PhysRevLett.91.047902)
+
 ## Where the hypothesis now stands
 
 **A.** A usable dependency is defined by a controllable distinction, the physical compositions that can carry or reveal it, and the operations that can use it. Modeling only joint participation misses restrictions on access. Modeling only pairwise access misses coherent and collective readouts. Modeling all endpoint reachability misses which occurrences can be connected within a resource budget. These are distinct ways of testing architectural complementarity.
 
-**H.** The next discriminating question is whether a physical rule can restrict which processes share a primitive or encoded mediator and thereby bound event-to-event access. It must let some dependencies relay, keep others exactly inaccessible when the mediator is returned, and define clock comparisons through the same admissible operations. The charge model shows one way access can change without supplying spatial edges. The walk models show how exact propagation and continuum behavior can come apart once edges and a step are supplied. The results give conditions to check at the missing link between those models. They leave the architectural origin of a Lorentzian cone and gravity open. [Next investigation](../OPEN_QUESTIONS.md#next-investigation)
+**H.** The next discriminating question is whether a physical rule can generate different usable interaction facilities and restrict which processes can share each mediator. It must let some dependencies relay, keep others exactly inaccessible when a mediator is returned, and define clock comparisons through the same admissible operations. A change in the physical state or availability of a program must be accounted for by those operations. The charge and walk models give opposite ends of this problem. One shows access changing without supplied spatial edges. The other shows how exact propagation and continuum behavior can come apart once edges and a step are supplied. The origin of a Lorentzian cone and gravity remains open. [Next investigation](../OPEN_QUESTIONS.md#next-investigation)
