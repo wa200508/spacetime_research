@@ -6,14 +6,17 @@ An investigation into causality, quantum mechanics, and the emergence of spaceti
 
 1. [Why a relationship need not be a usable dependency](synthesis/research_report.md). Joint distinctions and controllable signals have different operational requirements.
 2. [What makes a control independently usable?](synthesis/interface_selection.md). Two control families can arise from a nongeometric rule, yet a shared probe can restore signaling between them. The second investigation tests what the rule must preserve under composition.
+3. [What turns available operations into a causal boundary?](synthesis/composition_and_causal_geometry.md). The third investigation tests resource-dependent channels. The fourth compares exact support and geometry. The fifth tests what internal clocks and reusable fuel can enforce.
 
 | Research record | Contents |
 | --- | --- |
 | [Research brief](RESEARCH_BRIEF.md) and [hypothesis](HYPOTHESIS.md) | Commission, guiding statements, and what would count as architectural complementarity |
-| [Evidence matrix](literature/evidence_matrix.md), source notes on [causal availability](literature/source_notes/first_investigation.md) and [independent controls](literature/source_notes/interface_selection.md), and [bibliography](literature/bibliography.md) | Observations, formal results, assumptions, and compatible interpretations |
+| [Evidence matrix](literature/evidence_matrix.md), source notes on [causal availability](literature/source_notes/first_investigation.md), [independent controls](literature/source_notes/interface_selection.md), and [composition and geometry](literature/source_notes/composition_and_causal_geometry.md), and [bibliography](literature/bibliography.md) | Observations, formal results, assumptions, and compatible interpretations |
 | [Assumption inventory](ASSUMPTIONS.md) and [glossary](GLOSSARY.md) | Operational terms and the premises behind existing formulations |
 | [Candidate registry](architectures/candidate_registry.md) and [circularity audit](critiques/circularity_audit.md) | Competing mechanisms, controls, and failure conditions |
-| Diagnostics for [causal availability](experiments/conceptual/availability_tests.md) and [independent controls](experiments/conceptual/interface_selection.md), and [relativistic benchmarks](phenomena/relativistic_causality.md) | Exact small counterexamples and the requirements for a geometric explanation |
+| Diagnostics for [causal availability](experiments/conceptual/availability_tests.md), [independent controls](experiments/conceptual/interface_selection.md), [resource selection](experiments/conceptual/resource_selection_candidates.md), and [finite support](experiments/conceptual/finite_causal_support.md) | Exact counterexamples and tests of how access composes |
+| [Relativistic benchmarks](phenomena/relativistic_causality.md), [geometric diagnostics](phenomena/causal_geometry_diagnostics.md) and [quantum walk controls](experiments/conceptual/quantum_walk_cones.md) | Tests for causal order, continuum universality and physical clocks |
+| [Relational clock](experiments/conceptual/relational_clock.md) and [fuel and catalyst](experiments/conceptual/fuel_and_catalysts.md) | Tests of clocks, net fuel costs, and the difference between carrier transport and signaling |
 | [Findings](FINDINGS.md), [open questions](OPEN_QUESTIONS.md), and [research log](RESEARCH_LOG.md) | Classified results, a concrete follow-up, and the record of revisions |
 
 **Epistemic labels**

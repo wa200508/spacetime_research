@@ -48,3 +48,7 @@
 - Altafini, C. (2002). “Controllability of quantum mechanical systems by root space decomposition of su(N).” *Journal of Mathematical Physics* 43, 2051–2062. [Author preprint](https://arxiv.org/abs/quant-ph/0110147)
 - Marvian, I., & Spekkens, R. W. (2014). “Modes of asymmetry: The application of harmonic analysis to symmetric quantum dynamics and quantum reference frames.” *Physical Review A* 90, 062110. [Author preprint](https://arxiv.org/abs/1312.0680)
 - Lostaglio, M., & Müller, M. P. (2019). “Coherence and Asymmetry Cannot be Broadcast.” *Physical Review Letters* 123, 020403. [Author preprint](https://arxiv.org/abs/1812.08214)
+
+## Operational composition and geometry
+
+- See the [composition and geometry source record](source_notes/composition_and_causal_geometry.md) for primary references and the assumptions of the relay, causal-order, quantum-walk, clock and catalytic-resource comparisons.

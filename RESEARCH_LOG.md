@@ -17,3 +17,22 @@
 - Found that a two-level spectator can make the excluded reflection feasible under unrestricted connected real control of the larger system. Found the same failure from more limited premises. A coherent probe with access to both derived families gives a full real control algebra on the composite.
 - Tested charge-selective couplings as a repair. Direct protection from a single-charge probe can survive addition of more probes of the same kind. Composing probes can produce a neutral encoded register that defeats protection if any neutral register can be passed to the other family.
 - Reproduced the finite real-rotation witnesses and the 28-dimensional Lie span with exact arithmetic. Added the script, derivations, source notes, and a three-family selective-access target. [Second investigation](synthesis/interface_selection.md)
+
+## 2026-12-06 · Third investigation
+
+- Tested no-signaling on the pullbacks of available receiver effects under physically permitted continuations. Separated exact channel factorization from limited evidence about isolated reduced states.
+- Derived a contrast product for reproducible, compatible relays and checked failures under incompatible readouts and correlated memory. Compared ordinary composition with joint access in the switch of depolarizing channels.
+- Built a three-interface charge model with an available signal and an exact null. Opened the null by supplying a resonant resource without changing the control rule. Checked failure under a quartic interaction, neutral mediator, external register and shared dissipation.
+
+## 2026-12-06 · Fourth investigation
+
+- Held the input interaction graph fixed while comparing bounded depth, unrestricted relay, and finite continuous hopping. Wrote exact checks and isolated the analytic obstruction to a delayed strict onset.
+- Derived an exact fixed-dimension order obstruction and a flat-space compatibility criterion for jointly available records. Compared the criterion to prior work on jamming and common-future geometry.
+- Compared equal-support walks with unequal long-wavelength speeds and a square discrete bound with a circular continuum cone. Tested the separate issue of clock dynamics against a direction-dependent clock example and observed proper-time measurements.
+
+## 2026-12-06 · Fifth investigation
+
+- Put programmed propagation inside a finite quantum clock, checked exact stage-conditional states and derived early unconditional contrast. A changed clock readout and repeated stage labels gave additional tests.
+- Implemented exact fuel-budget and returned-mediator experiments. The budget excludes high carrier levels with one carrier, while resident excitations can relay a chosen distinction using the same fuel. Recorded a scoped repair using distinct fuel types and its dependence on available preparations and couplings.
+- Checked a finite mediator with input-independent standalone statistics at every gate boundary, while joint coherent control transfers a chosen bit.
+- Consolidated the three investigations and their primary-source comparisons. [Research synthesis](synthesis/composition_and_causal_geometry.md)

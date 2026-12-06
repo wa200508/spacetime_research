@@ -2,6 +2,8 @@
 
 The first investigation isolates exact non-signaling in algebraically specified contexts. Four separate requirements matter when connecting that result to relativity.
 
+Later investigations test [exact support under composition](../experiments/conceptual/finite_causal_support.md), [the geometry of joint comparison and clock laws](causal_geometry_diagnostics.md), and [universality of low-energy propagation](../experiments/conceptual/quantum_walk_cones.md).
+
 | Requirement | What must be shown |
 | --- | --- |
 | Approximate propagation bound | A disturbance outside an emergent neighborhood is small according to a specified measure. A Lieb–Robinson estimate is an example. |

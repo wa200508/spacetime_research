@@ -2,6 +2,17 @@
 
 ## Next investigation
 
+**H. Can independently justified rules for which events can use the same physical mediator yield a stable pattern of event-to-event access?** The fuel model rules out treating net expenditure as a universal bound. A mediator can return to its initial state while the receiver learns a chosen bit. The internal-clock model gives exact conditional stages while leaving the timing of available readouts to a distinct rule. The next model must treat clock facilities, probe ownership and the physical preparation of native and encoded mediators as part of the architecture. [Third through fifth investigations](synthesis/composition_and_causal_geometry.md)
+
+1. Start with a preparation and control rule that generates or consumes a resource whose interaction possibilities depend on how it was physically produced. Use distinct resonant fuel types as a baseline. Compare a rule that supplies charge classes directly with one that physically generates and retains them. Specify the controller, the receiver, and the way one can compare their records.
+2. Test whether exact absence of an early distinction survives added copies, returned catalysts, coherent feedback and encoded neutral programs. Compare clock readings in separate systems using operations admitted by the same rule. For a fixed continuum Hamiltonian and fixed access sets, use the analytic obstruction as a control. State which premise changes if exact delayed support is obtained.
+3. Recover a reachability relation between occurrences with an operational interval measure. Test for the wrong cone shapes, abstract orders that cannot embed in the target dimension, and the geometry of collective comparisons. A model of a permitted envelope may contain unrealized or zero-capacity channels in a particular background.
+4. Compare at least two propagating species and at least two readable clock implementations. A common envelope still permits different continuum wave speeds or a distinct clock law. Include how any interactions align effective speeds and whether agreement holds only in a low-energy approximation.
+
+The target of this pass is a meaningful constraint on the architecture-to-causality step or a model that advances it. Geometry-based dynamics of gravity remain a subsequent target. [Relativistic benchmarks](phenomena/relativistic_causality.md)
+
+## Protocol for the third investigation
+
 **H. Can a nongeometric rule select how physical control resources are reused, admitting some channels while excluding other channels under composition?** The second investigation derived a conditional control split, then broke its isolation by allowing a shared probe. Charging the probes protected against some direct couplings, but neutral logical registers could be assembled and used as relays. The next model has to specify how physical controls acquire, retain, and pass such resources. [Second investigation](synthesis/interface_selection.md)
 
 1. Start from noncommuting physical data, such as a small interaction or error algebra and a rule for generating more resources. Ask whether the data identify at least three independently operable families. List the admissible elementary preparations, measurements and couplings before looking at signaling. A hand-assigned list of forbidden pairs would supply the dependency restriction the model is meant to explain.
