@@ -24,6 +24,8 @@ A candidate system is a description whose distinctions persist across some compo
 
 **Discriminating test.** Predict a candidate description from structure that is physically motivated independently of the target components. Then ask whether the retained distinctions still suffice under previously unused, physically motivated changes. Where the description fails, predict which missing correlation or mode becomes indispensable. Compare this with closure only for a single preparation or only after stipulating an allowed instrument. A successful model should recover a nontrivial autonomous pattern while also allowing a change in scope as interaction or scale changes. Approximate closure might account for objecthood while leaving the exact relativistic accessibility boundary to further structure.
 
+**Eighth investigation.** A spectral response selects excitation directions under known probes. Two models with identical two-point responses can differ under repeated excitation. Haag–Ruelle scattering proves a stronger form of composition using specified locality and a stable spectral branch. This gives positive and negative controls for the predictive-closure hypothesis. [Persistent excitations](../synthesis/persistence_and_composition.md)
+
 ## 3. Physical identity from records that remain usable
 
 **H.** A distinction may become repeatedly identifiable because it is preserved in further physical relations and can be recovered in several ways. In this approach, records of a pattern can stabilize its identity even if physics supplies no permanent labels for the individual constituents. Coherent distinctions that require a joint comparison can coexist with relatively stable records that several readouts can use.

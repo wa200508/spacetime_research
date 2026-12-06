@@ -56,3 +56,7 @@
 ## Emergent systems and architectural composition
 
 - See the [system emergence source record](source_notes/system_emergence.md) for primary references on path-integral gluing, invariance, subsystem algebras, collective physics, relational quantum mechanics, and physical records.
+
+## Dynamical persistence and composition
+
+- See the [dynamical identity source record](source_notes/dynamical_identity.md) for spectral response, helium quasiparticle decay, relativistic and lattice scattering, gauge sectors, and Hamiltonian reconstruction.

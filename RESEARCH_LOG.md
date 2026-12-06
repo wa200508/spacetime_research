@@ -49,3 +49,10 @@
 - Examined what counts as a physical system in observable-induced factorizations, algebraic field theory, gauge constraints, exchange interference, collective excitations, conservation, relational quantum mechanics and physical record formation.
 - Distinguished amplitude gluing and the action principle from selection of physically usable boundaries. Used rephasing, memory, constrained joint preparation and alternative record descriptions to identify where the proposed explanation could be circular.
 - Compared four candidate principles on explanatory gain, supplied structure, and independently checkable failures. Recorded the next selection question before introducing a new model. [Architectural synthesis](synthesis/systems_from_composition.md)
+
+## 2026-12-06 · Eighth investigation
+
+- Chose an existing conditional explanation of emergent objects to test the predictive-closure hypothesis. Separated spectral identification, asymptotic composition and physically implementable preparation in Haag–Ruelle scattering and its lattice counterpart.
+- Compared persistent excitation and its breakdown in helium under changed pressure and temperature. Identified which restrictions close a two-roton decay channel and which further dynamics govern the observed damping.
+- Used spectral residues to distinguish a detected excitation direction from a complete subsystem. Compared two-point equivalence with repeated-excitation failure and reviewed photon blockade as a separate empirical comparison.
+- Audited the covariance obstruction for a single Hamiltonian, including the scope of orbit-based reconstruction. Compared predictive sufficiency at a declared boundary with the additional physical information needed to use an internal distinction. [Eighth investigation](synthesis/persistence_and_composition.md)

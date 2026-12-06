@@ -2,6 +2,15 @@
 
 ## Next investigation
 
+**H. Can the same physical principles select a persistent distinction and determine whether physical processes can combine or independently change it?** Stable spectral responses give a way to identify candidates. Scattering provides a derivation of composition with locality and spectral conditions supplied. The next investigation should look for independently motivated data about changes and joint responses that could do part of the work otherwise done by assumed spatial locality. [Eighth investigation](synthesis/persistence_and_composition.md)
+
+1. Identify a candidate from a whole dynamical description and a physically motivated family of responses without assigning those responses to the proposed factors. Track which input distinguishes that family. Test whether an apparent mode count survives independent measurements and changes of representation.
+2. Check the candidate against a response held out of the selection, such as simultaneous or repeated excitation, a coincidence observable, or the return of an omitted degree of freedom through memory. Require quantitative or qualitative predictions about where apparent autonomy fails. Agreement in the selection observable alone cannot decide.
+3. Compare a case in which independent composition is derived with one in which the description breaks down, such as an isolated branch versus a continuum or an accessible memory. If a separation estimate is invoked, identify the origin of that estimate and whether the proposal supplied a background graph, prescribed apparatus, or time and translation structure.
+4. Apply the established shared-probe and joint-record diagnostics only after the candidate identifies the relevant physical roles. When the construction yields an equivalence class of system assignments, determine whether the remaining choices can be distinguished by independently motivated physical operations. [Spectral and scattering diagnostics](experiments/conceptual/spectral_identity.md)
+
+## Protocol after the seventh investigation
+
 **H. Can physically motivated composition rules select a family of identifiable systems and determine which of their distinctions can be reused?** The revised inquiry starts with descriptions of whole alternatives. It treats the system–environment distinction, operational independence, and causal separation as possible outputs. Previous channel models provide counterexamples and checks once a proposal gives meaning to the interfaces they use. [Seventh investigation](synthesis/systems_from_composition.md)
 
 1. Compare selection by invariance, predictive closure, durable records, and global consistency before implementing another gate or mediator model. State which action, state, alternatives, physical constraints, and composition data a candidate receives. Identify any part of the input that already specifies components, support, or a causal cut.

@@ -8,6 +8,7 @@ An investigation into causality, quantum mechanics, and the emergence of spaceti
 2. [What makes a control independently usable?](synthesis/interface_selection.md). Two control families can arise from a nongeometric rule, yet a shared probe can restore signaling between them. The second investigation tests what the rule must preserve under composition.
 3. [What turns available operations into a causal boundary?](synthesis/composition_and_causal_geometry.md). Investigations three through six test resource-dependent channels, exact support and geometry, internal clocks, and programmed access.
 4. [How could physical systems emerge from composition?](synthesis/systems_from_composition.md). The seventh investigation rereads the first six as architectural evidence and asks how systems, records and causal accessibility might arise together.
+5. [When does a persistent excitation count as a system?](synthesis/persistence_and_composition.md). The eighth investigation compares what spectroscopy, scattering and physical composition can establish about a candidate system.
 
 | Research record | Contents |
 | --- | --- |
@@ -20,6 +21,7 @@ An investigation into causality, quantum mechanics, and the emergence of spaceti
 | [Relational clock](experiments/conceptual/relational_clock.md) and [fuel and catalyst](experiments/conceptual/fuel_and_catalysts.md) | Tests of clocks, net fuel costs, and the difference between carrier transport and signaling |
 | [Programmed access](experiments/conceptual/programmed_access.md) | Tests of when a physical program can open a connection and what a complete reference can rule out |
 | [System emergence evidence](literature/source_notes/system_emergence.md) and [candidate principles](architectures/relational_composition.md) | Evidence from action, quantum fields, gauge constraints, identical particles, collective physics and records, with the input assumptions made explicit |
+| [Dynamical identity sources](literature/source_notes/dynamical_identity.md) and [spectral and scattering diagnostics](experiments/conceptual/spectral_identity.md) | Conditional explanations of excitation identity and composition, and limits of selecting physical readouts from spectra |
 | [Findings](FINDINGS.md), [open questions](OPEN_QUESTIONS.md), and [research log](RESEARCH_LOG.md) | Classified results, a concrete follow-up, and the record of revisions |
 
 **Epistemic labels**
