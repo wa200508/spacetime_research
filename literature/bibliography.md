@@ -60,3 +60,7 @@
 ## Dynamical persistence and composition
 
 - See the [dynamical identity source record](source_notes/dynamical_identity.md) for spectral response, helium quasiparticle decay, relativistic and lattice scattering, gauge sectors, and Hamiltonian reconstruction.
+
+## Topological excitation identity and reuse
+
+- See the [topological excitation source record](source_notes/topological_excitations.md) for the toric code and its boundaries, algebraic charge sectors, fracton mobility, Ising fusion, entanglement reconstruction, and fractional quantum Hall evidence.

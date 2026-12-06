@@ -56,3 +56,11 @@
 - Compared persistent excitation and its breakdown in helium under changed pressure and temperature. Identified which restrictions close a two-roton decay channel and which further dynamics govern the observed damping.
 - Used spectral residues to distinguish a detected excitation direction from a complete subsystem. Compared two-point equivalence with repeated-excitation failure and reviewed photon blockade as a separate empirical comparison.
 - Audited the covariance obstruction for a single Hamiltonian, including the scope of orbit-based reconstruction. Compared predictive sufficiency at a declared boundary with the additional physical information needed to use an internal distinction. [Eighth investigation](synthesis/persistence_and_composition.md)
+
+## 2026-12-06 · Ninth investigation
+
+- Compared toric-code endpoints, fracton mobility and Ising fusion to separate identity, available changes and jointly readable properties. Used boundary absorption and a compensating charge as tests of what follows from a fixed global constraint.
+- Checked two exact ways that a description can lose physically reusable information. Vacuum compression can omit a whole two-step operation through excited sectors. Instruments that agree on a loop bit can leave distinguishable physical records and subsequent check statistics.
+- Compared the lattice and algebraic derivations with ground-state reconstruction of fusion and evidence from fractional quantum Hall shot noise and interferometry. The toric-code and double-semion comparison supplies a case where fusion rules match and phase-sensitive predictions differ. Recorded the state, geometry, local operator support, and physical controls supplied in each case.
+- Verified the toric-code and X-cube identities on small periodic lattices using exact parity calculations. Checked the loop measurement effects and the Ising fusion probabilities in exact arithmetic.
+- Prioritized the origin of support for comparison. The next selection rule must obtain predictive equivalences and failure conditions without receiving the spatial regions it is meant to recover. [Ninth investigation](synthesis/topological_excitations.md)

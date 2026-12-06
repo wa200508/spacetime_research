@@ -2,6 +2,15 @@
 
 ## Next investigation
 
+**H. Can physical composition select where a comparison is supported without taking the regions as input?** The toric code explains when two routes act equivalently and when a winding or intermediate excitation makes their difference usable. Conservation and fusion also determine which joint charge readings are compatible. These results use an existing local operator algebra. The next investigation should ask what independently motivated data could select an equivalent support structure. [Ninth investigation](synthesis/topological_excitations.md)
+
+1. Compare at least two ways to recognize when whole processes are physically interchangeable, such as deformation invariance and equality under continuations permitted by the dynamics. Distinguish an equivalence for one preparation, one readout or one sector from equivalence that survives the available compositions. Write down the physical source of the permitted comparisons before using them as data.
+2. Hold out a change of physical context from the selection step. Predict which equivalences survive a changed boundary condition or the availability of an intermediate sector. Test the prediction against an observable outcome such as a phase, a subsequent syndrome measurement, or a compatibility condition for fusion outcomes.
+3. Check ambiguity on the same state and algebra. Compare descriptions that agree on fusion rules or current readouts while differing in phase-sensitive comparisons, accessible records, or the physically realizable continuations. If the starting data cannot choose among them, identify the independent evidence that could.
+4. Evaluate separately whether the derived support selects candidate systems and whether it limits the controlled propagation of distinctions. Preserve the relay and resource-extension tests from the earlier investigations. A recovered ordering of algebraic composition still needs a physical account of availability at particular occurrences. [Composition diagnostics](experiments/conceptual/topological_composition.md)
+
+## Protocol after the eighth investigation
+
 **H. Can the same physical principles select a persistent distinction and determine whether physical processes can combine or independently change it?** Stable spectral responses give a way to identify candidates. Scattering provides a derivation of composition with locality and spectral conditions supplied. The next investigation should look for independently motivated data about changes and joint responses that could do part of the work otherwise done by assumed spatial locality. [Eighth investigation](synthesis/persistence_and_composition.md)
 
 1. Identify a candidate from a whole dynamical description and a physically motivated family of responses without assigning those responses to the proposed factors. Track which input distinguishes that family. Test whether an apparent mode count survives independent measurements and changes of representation.
