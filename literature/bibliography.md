@@ -68,3 +68,7 @@
 ## Observable support and modular reconstruction
 
 - See the [observable support source record](source_notes/observable_support.md) for source and detector comparisons, dynamical locality, algebraic complements, and reconstruction from modular inclusions or conjugations.
+
+## Passivity, positive energy, and response support
+
+- See the [passivity and causal order source record](source_notes/energy_and_causal_order.md) for thermodynamic state selection, energy measurements, superfluid dissipation, modular covariance, and exact support tests.

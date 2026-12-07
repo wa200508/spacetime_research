@@ -11,6 +11,7 @@ An investigation into causality, quantum mechanics, and the emergence of spaceti
 5. [When does a persistent excitation count as a system?](synthesis/persistence_and_composition.md). The eighth investigation compares what spectroscopy, scattering and physical composition can establish about a candidate system.
 6. [What makes an emergent excitation physically usable?](synthesis/topological_excitations.md). The ninth investigation uses topological excitations to distinguish physical identity, mobility, fusion and the availability of information after measurement.
 7. [Can physical comparisons determine where a process acts?](synthesis/support_from_observables.md). The tenth investigation compares field responses that underdetermine a source with algebraic reconstructions that recover a continuum of regions from selected observables.
+8. [Can energy stability select a causal direction?](synthesis/energy_and_causal_order.md). The eleventh investigation holds energy stability fixed and tests whether physical responses stay inside the resulting cone.
 
 | Research record | Contents |
 | --- | --- |
@@ -26,6 +27,7 @@ An investigation into causality, quantum mechanics, and the emergence of spaceti
 | [Dynamical identity sources](literature/source_notes/dynamical_identity.md) and [spectral and scattering diagnostics](experiments/conceptual/spectral_identity.md) | Conditional explanations of excitation identity and composition, and limits of selecting physical readouts from spectra |
 | [Topological excitation sources](literature/source_notes/topological_excitations.md) and [composition diagnostics](experiments/conceptual/topological_composition.md) | Quasiparticle and interferometry evidence, fixed-sector fusion, and tests of what survives a change of route, boundary, or instrument |
 | [Observable support sources](literature/source_notes/observable_support.md) and [reconstruction diagnostics](experiments/conceptual/observable_support.md) | Exact source-history ambiguity, dependence on which perturbations can be tested, and what modular inclusions recover |
+| [Passivity and energy sources](literature/source_notes/energy_and_causal_order.md) and [causal-order diagnostics](experiments/conceptual/energy_and_causal_order.md) | Energy thresholds, directions of ground-state stability, and exact tests of whether those directions determine support |
 | [Findings](FINDINGS.md), [open questions](OPEN_QUESTIONS.md), and [research log](RESEARCH_LOG.md) | Classified results, a concrete follow-up, and the record of revisions |
 
 **Epistemic labels**

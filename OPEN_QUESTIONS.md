@@ -2,6 +2,15 @@
 
 ## Next investigation
 
+**H. What physical rule can select both the sources a theory admits and the exact support of their responses?** Positive energy and complete passivity can restrict states and translations. Identical energy cones can still accompany different retarded responses. The next comparison should ask what additional physical principle constrains influence, and whether that same principle selects the observable families needed for one-sided algebraic containment. [Eleventh investigation](synthesis/energy_and_causal_order.md)
+
+1. Look for a physically motivated restriction on the equations and couplings that accounts for an analogue of the local flux bound. Identify what controls observable differences and why the bound applies independently of the proposed cone. A pointwise energy density or formal locality of a differential equation alone does not suffice. [Local energy comparison](experiments/conceptual/energy_and_causal_order.md#what-a-bound-on-local-energy-flux-explains)
+2. Hold the positivity cone fixed across two cases and test retarded support with compact source and readout families. Use the gapless wave pair and the gap-tuning diagnostic as controls. Test an independently introduced field, interaction, or readout to see whether it respects the same boundary. Distinguish a small response, an exact null, and a null that changes when the next operation is admitted.
+3. Trace exactly where support constraints enter the argument. Hyperbolic propagation in a supplied geometry can provide a positive control. An origin claim needs to show why the same physical rules select the comparisons and explain how they are ordered, without giving the expected regions or advanced and retarded split as input.
+4. If a candidate identifies nested observable families, test genuine one-sided containment and usable comparisons in their overlap. Compare both shifts of the wedge, where the algebraic signs reflect different boundaries, and the earlier example where modular translations survive the loss of bounded-interval observables. [Exact diagnostics](experiments/conceptual/energy_and_causal_order.md) · [Modular controls](experiments/conceptual/observable_support.md#what-an-exact-modular-construction-demands)
+
+## Protocol after the tenth investigation
+
 **H. What physical property could select a nontrivial half-sided inclusion of observables?** A common state and suitable nested algebras yield an ordered continuum. Known field theories can relate algebraic support to changes under specified perturbations. Neither result supplies the initial family of physically available changes or explains its sidedness. [Tenth investigation](synthesis/support_from_observables.md)
 
 1. Compare ways of selecting observable families from invariance under physically justified alterations of a whole process. State where the alterations come from, including which can be realized, what they preserve, and which descriptions count as the same physical operation. Withhold sender and receiver roles, spatial regions, and orientation.

@@ -72,3 +72,11 @@
 - Used the fixed-modular-data deformation with scalar bounded-interval algebras to test locality inferred from symmetry alone. Derived constraints on bounded and recurrent modular constructions.
 - Compared selection by invariant responses with dynamical locality and its dependence on admitting external-source perturbations. The next question is the physical origin of a half-sided selection rule and usable observables in the resulting overlaps. [Tenth investigation](synthesis/support_from_observables.md)
 - Checked the source identities and the retarded integral for a traveling pulse symbolically, along with the modular scaling and density-matrix flow formulas.
+
+## 2026-12-07 · Eleventh investigation
+
+- Examined complete passivity and covariant thermodynamic characterizations as candidate selectors of one-sided observable structure. Recorded how the work protocols, inertial translation families, and wedge algebras enter the established results.
+- Held the cone of positive-energy translations fixed while changing retarded support in gapped and gapless free-field comparisons. The gap tuning leaves local counts invariant, and the higher-spatial-derivative control leaves the canonical field and local source prescription in place.
+- Derived the elementary flux bound that suffices for Klein–Gordon finite propagation and checked how the quartic wave current evades it. This gives a conditional positive mechanism to compare with energy stability alone.
+- Compared work records and quadrature readouts of two forced oscillator sequences. Used the two wedge-null shifts and condensate heating measurements to test distinct physical interpretations of sidedness and velocity bounds.
+- Moved the next test to structural conditions on response support and the admissibility of perturbations. A mechanism should predict the effect of a change of probes or equations with energy positivity held fixed. [Eleventh investigation](synthesis/energy_and_causal_order.md)
